@@ -783,3 +783,16 @@ VanillaTilt.init(document.querySelectorAll(".food-card"), {
     glare: true,
     "max-glare": 0.3
 });
+
+
+// Vanta.js Background
+VANTA.NET({
+    el: "#home",
+    mouseControls: true,
+    touchControls: true,
+    minHeight: 200,
+    minWidth: 200,
+    scale: 1,
+    color: 0xff9900,
+    backgroundColor: 0x151515
+});

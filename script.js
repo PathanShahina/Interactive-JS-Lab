@@ -776,3 +776,10 @@ typewriter
     .deleteAll()
     .start();
     
+// Vanilla Tilt.js
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.3
+});

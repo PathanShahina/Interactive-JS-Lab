@@ -303,3 +303,7 @@ footer p {
     }
 
 }
+
+.food-card {
+    transform-style: preserve-3d;
+}

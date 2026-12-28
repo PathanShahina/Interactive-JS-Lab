@@ -1,8 +1,4 @@
-
-/* =====================================
-   MODULE 1: VARIABLES AND SCOPE
-===================================== */
-
+//Module-1
 const canteenName = "RGUKT Canteen";
 
 const gstRate = 5;
@@ -67,10 +63,8 @@ function exploreScope() {
     console.log(output);
 }
 
+//Module-2
 
-/* =====================================
-   MODULE 2: JAVASCRIPT FUNCTIONS
-===================================== */
 
 // Function Declaration
 
@@ -184,9 +178,7 @@ function parameterFunction() {
 })();
 
 
-/* =====================================
-   MODULE 3: JAVASCRIPT EVENTS
-===================================== */
+//Module-3
 
 // Mouse Events
 
@@ -301,9 +293,7 @@ document.getElementById("searchInput")
 });
 
 
-/* =====================================
-   MODULE 4: EVENT TRIGGERS
-===================================== */
+//Module-4
 
 // Inline Event Handling
 
@@ -397,9 +387,7 @@ document.addEventListener("orderPlaced", function(event) {
 });
 
 
-/* =====================================
-   MODULE 5: POPUP BOXES
-===================================== */
+//Module-5
 
 // Alert Box
 
@@ -455,10 +443,7 @@ function showPrompt() {
 }
 
 
-/* =====================================
-   MINI APPLICATION:
-   FOOD MENU AND SHOPPING CART
-===================================== */
+//Mini Application
 
 const foodItems = [
 
@@ -749,9 +734,7 @@ function placeOrder() {
 }
 
 
-/* =====================================
-   WINDOW AND DOCUMENT EVENTS
-===================================== */
+//Window and Document Event
 
 document.addEventListener("DOMContentLoaded", function() {
 
@@ -775,3 +758,21 @@ window.addEventListener("scroll", function() {
 // Initialize cart
 
 displayCart();
+
+const typewriter = new Typewriter(
+    document.getElementById("typewriter"),
+    {
+        loop: true,
+        delay: 75
+    }
+);
+
+typewriter
+    .typeString("Campus Canteen<br>Ordering System")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Enjoy Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+    
